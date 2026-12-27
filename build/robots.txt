@@ -1,1 +1,4 @@
-User-agent: * Disallow:
+User-agent: *
+Disallow:
+
+Sitemap: https://www.oatunbaked.com/sitemap.txt
